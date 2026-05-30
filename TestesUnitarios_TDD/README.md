@@ -6,7 +6,7 @@ Natalia Bento
 
 ## Disciplina
 
-(Preencher)
+Verificação e validação de software
 
 ## Cenário Escolhido
 
